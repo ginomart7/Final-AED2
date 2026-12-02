@@ -1,0 +1,32 @@
+# Credenciales locales de base de datos (NUNCA subir a Git)
+db.properties
+**/db.properties
+.env
+*.env
+
+# Guia personal de estudio para defensa oral
+Documentacion/Guia_Estudio_Defensa.md
+
+# Build / Maven / Java
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDEs (NetBeans, IntelliJ, VS Code, Eclipse)
+nbproject/private/
+**/nbproject/private/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini

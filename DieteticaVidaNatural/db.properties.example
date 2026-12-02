@@ -1,0 +1,8 @@
+# Plantilla de configuracion de conexion a MySQL
+# Copie este archivo como "db.properties" en la carpeta DieteticaVidaNatural/
+# y complete sus credenciales locales (db.properties esta ignorado por Git).
+db.host=localhost
+db.port=3306
+db.name=dietetica_vida_natural_bd
+db.user=tu_usuario
+db.password=tu_password
